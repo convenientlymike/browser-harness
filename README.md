@@ -1,6 +1,6 @@
 # browser-harness
 
-[![CI](https://img.shields.io/github/actions/workflow/status/convenientlymike/browser-harness/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/convenientlymike/browser-harness/actions) [![npm version](https://img.shields.io/npm/v/browser-harness?style=flat-square)](https://www.npmjs.com/package/browser-harness) [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE) [![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen?style=flat-square)](https://nodejs.org) [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square&logo=typescript)](https://www.typescriptlang.org)
+[![CI](https://img.shields.io/github/actions/workflow/status/convenientlymike/browser-harness/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/convenientlymike/browser-harness/actions) [![Version](https://img.shields.io/github/package-json/v/convenientlymike/browser-harness?style=flat-square&label=version)](package.json) [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE) [![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen?style=flat-square)](https://nodejs.org) [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square&logo=typescript)](https://www.typescriptlang.org)
 
 **A CDP-driven browser event capture CLI — surfaces the runtime failures that source-reading can't see.**
 
