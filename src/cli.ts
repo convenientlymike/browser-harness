@@ -31,9 +31,9 @@ SUMMARY OPTIONS
   --json                  Emit raw JSON instead of markdown
 
 EXAMPLES
-  npx harness capture https://example.com --out run1/events.jsonl --duration 60
-  npx harness summary run1/events.jsonl
-  npx harness summary run1/events.jsonl --json | jq '.byKind.pageerror'
+  node dist/cli.js capture https://example.com --out run1/events.jsonl --duration 60
+  node dist/cli.js summary run1/events.jsonl
+  node dist/cli.js summary run1/events.jsonl --json | jq '.byKind.pageerror'
 `.trim();
 
 // ---------------------------------------------------------------------------
